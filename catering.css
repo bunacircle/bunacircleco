@@ -1,0 +1,8 @@
+.catering-page { max-width: 56rem; margin: auto; padding: clamp(2rem, 6vw, 5rem) 1.5rem; }
+.catering-page h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); overflow-wrap: break-word; }
+.catering-page h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.12; }
+.catering-page section { padding: 2rem 0; border-bottom: 1px solid var(--line); }
+.catering-page .button { display: inline-block; text-decoration: none; }
+.catering-photo { margin-top: 2rem; max-height: 28rem; object-fit: cover; height: auto; }
+.catering-page li { margin: .75rem 0; }
+.catering-page a { text-underline-offset: .2rem; }

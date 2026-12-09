@@ -1,6 +1,6 @@
 # Buna Circle Co.
 
-Static single-page website for Buna Circle's Ethiopian specialty coffee cart and catering service in DC, Maryland, and Virginia.
+Static website for Buna Circle's Ethiopian specialty coffee cart and catering service in DC, Maryland, and Northern Virginia.
 
 ## Staff promotional email studio
 
@@ -77,3 +77,11 @@ The existing `INQUIRY_EMAILS` binding, `InquiryEmail` class, and migration remai
 Historical hashes are a deployment-time snapshot. Later submissions directly to the old Google Form, or manually added rows, bypass the website check. Use the native website form for intake; refresh the private history when importing records from other sources. Existing rows are retained.
 
 Run `npm test` for returning customers, historical event matches, normalization, concurrent requests, uncertain-delivery retries, legacy email-only claims, storage failures, and the existing validation/email checks.
+
+## Search visibility
+
+The homepage links to four static service pages: `/wedding-coffee-catering/`, `/private-event-coffee-catering/`, `/corporate-coffee-catering/`, and `/apartment-resident-coffee-catering/`. Private celebrations include birthdays, baby showers, bridal showers, graduations, and other milestones. These pages share `styles.css` and `catering.css` and link to the existing `/book/` inquiry flow.
+
+Each public service page has its own title, description, canonical URL, and Service structured data. The homepage describes the Organization using public contact information. Keep offerings and service areas aligned with visible copy; do not invent an address, reviews, prices, or availability for structured data. Add any new indexable service page to `sitemap.xml` and link it from an existing public page. The protected email studio remains excluded from indexing.
+
+After deployment, verify all sitemap URLs load successfully and submit `https://www.bunacircleco.com/sitemap.xml` in the verified Google Search Console property. Use URL Inspection to check indexing and request a crawl of key pages. A published page or submitted sitemap does not establish that Google indexed or ranked it. Track impressions, clicks, relevant search queries, and inquiries over time. Google Business Profile details, genuine customer reviews, and venue/partner links are separate local-search work; changes here do not manage those accounts.
