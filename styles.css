@@ -1,3 +1,10 @@
+@font-face { font-family: "Bamberg Serial"; src: url("assets/fonts/bamberg-regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cera Basic"; src: url("assets/fonts/cera-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Century Gothic"; src: url("assets/fonts/century-gothic-regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Century Gothic"; src: url("assets/fonts/century-gothic-bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Century Gothic"; src: url("assets/fonts/century-gothic-italic.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Century Gothic"; src: url("assets/fonts/century-gothic-bold-italic.otf") format("opentype"); font-weight: 700; font-style: italic; font-display: swap; }
+
 :root {
   --ink: #162218;
   --forest: #20361f;
@@ -7,8 +14,9 @@
   --brass: #b78c4d;
   --clay: #a75334;
   --line: rgba(22,34,24,.17);
-  --sans: "DM Sans", sans-serif;
-  --serif: "Fraunces", serif;
+  --sans: "Century Gothic", sans-serif;
+  --serif: "Bamberg Serial", serif;
+  --secondary: "Cera Basic", sans-serif;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -37,10 +45,10 @@ nav a:hover { color: var(--clay); }
 .hero-copy { padding: clamp(4rem, 8vw, 8rem) clamp(1.5rem, 6vw, 7rem); display: flex; flex-direction: column; justify-content: center; }
 .eyebrow { margin: 0 0 1.1rem; color: var(--clay); font-size: .7rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
 h1, h2, h3, p { margin-top: 0; }
-h1, h2 { font-family: var(--serif); font-weight: 500; letter-spacing: -.035em; line-height: .97; }
+h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -.035em; line-height: .97; }
 h1 { max-width: 760px; margin-bottom: 1.5rem; font-size: clamp(3.7rem, 6.8vw, 7.6rem); }
 h2 { font-size: clamp(2.6rem, 5vw, 5.25rem); }
-h3 { font-family: var(--serif); font-size: 1.55rem; line-height: 1.12; }
+h3 { font-family: var(--secondary); font-size: 1.55rem; line-height: 1.12; }
 .hero-lead { max-width: 570px; color: #455047; font-size: clamp(1rem, 1.4vw, 1.2rem); }
 .hero-actions { margin-top: 1.5rem; display: flex; align-items: center; gap: 1.5rem; }
 .text-link { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; text-underline-offset: .25rem; }
@@ -77,7 +85,7 @@ h3 { font-family: var(--serif); font-size: 1.55rem; line-height: 1.12; }
 blockquote { margin: 2rem 0 0; color: var(--clay); font-family: var(--serif); font-size: 1.6rem; font-style: italic; }
 .services { background: var(--cream); }
 .section-heading { display: grid; grid-template-columns: 1.3fr .7fr; align-items: end; gap: 3rem; margin-bottom: 3.5rem; }
-.section-heading h2 { margin-bottom: 0; }
+.section-heading h1, .section-heading h2 { margin-bottom: 0; }
 .section-heading > p { max-width: 450px; margin-bottom: .5rem; color: #536055; }
 .service-tabs, .menu-switcher { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
 .service-tabs button, .menu-switcher button { border: 1px solid var(--line); background: transparent; padding: .65rem 1rem; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
@@ -87,7 +95,7 @@ blockquote { margin: 2rem 0 0; color: var(--clay); font-family: var(--serif); fo
 .service-card:hover, .service-card.featured { background: var(--forest); color: white; }
 .service-card[hidden] { display: none; }
 .service-number { color: var(--clay); font-size: .72rem; font-weight: 700; }
-.service-card h3 { margin-top: auto; max-width: 280px; }
+.service-card h2, .service-card h3 { margin-top: auto; max-width: 280px; }
 .service-card p { color: inherit; opacity: .72; }
 .service-meta { padding-top: 1rem; border-top: 1px solid currentColor; font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; opacity: .68; }
 .menu-section { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(3rem, 8vw, 8rem); background: var(--forest); color: var(--cream); }
@@ -211,3 +219,14 @@ dialog::backdrop { background: rgba(10,19,11,.78); backdrop-filter: blur(5px); }
 }
 
 a.button, a.booking-fab { text-decoration: none; }
+
+/* Keep the services-first layout while giving it the page heading. */
+#services-title { font-size: clamp(2.6rem, 5vw, 5.25rem); }
+#hero-title { max-width: 760px; margin-bottom: 1.5rem; font-size: clamp(3.7rem, 6.8vw, 7.6rem); }
+.catering-faq { max-width: 70rem; margin-inline: auto; }
+.catering-faq details { border-bottom: 1px solid var(--line); padding: 1rem 0; }
+.catering-faq summary { cursor: pointer; font-weight: 700; }
+.catering-faq details p { margin: 1rem 0 0; }
+.catering-footer-links { grid-column: 1 / -1; line-height: 2; }
+
+.service-card h2 { font-family: var(--secondary); font-size: 1.55rem; font-weight: 700; letter-spacing: normal; line-height: 1.12; }
