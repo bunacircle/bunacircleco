@@ -85,3 +85,9 @@ The homepage links to four static service pages: `/wedding-coffee-catering/`, `/
 Each public service page has its own title, description, canonical URL, and Service structured data. The homepage describes the Organization using public contact information. Keep offerings and service areas aligned with visible copy; do not invent an address, reviews, prices, or availability for structured data. Add any new indexable service page to `sitemap.xml` and link it from an existing public page. The protected email studio remains excluded from indexing.
 
 After deployment, verify all sitemap URLs load successfully and submit `https://www.bunacircleco.com/sitemap.xml` in the verified Google Search Console property. Use URL Inspection to check indexing and request a crawl of key pages. A published page or submitted sitemap does not establish that Google indexed or ranked it. Track impressions, clicks, relevant search queries, and inquiries over time. Google Business Profile details, genuine customer reviews, and venue/partner links are separate local-search work; changes here do not manage those accounts.
+
+### December 29 SEO refresh
+
+The services-first homepage and local brand fonts are preserved. The first content heading is the coffee-catering H1; the brand tagline remains in the hero. Public service pages include visible breadcrumbs and Organization, Service and BreadcrumbList structured data. The visible planning questions use confirmed service facts; no FAQ rich-result claim is made. The website links to the verified public Business Profile, without publishing a street address or unconfirmed operating hours. External Google Fonts requests were removed because the configured typography is local.
+
+When changing public content, update the relevant sitemap lastmod date only when that page actually changes. Indexing requests and sitemap submission help discovery; they do not guarantee indexing or ranking.

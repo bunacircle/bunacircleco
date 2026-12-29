@@ -6,3 +6,6 @@
 .catering-photo { margin-top: 2rem; max-height: 28rem; object-fit: cover; height: auto; }
 .catering-page li { margin: .75rem 0; }
 .catering-page a { text-underline-offset: .2rem; }
+
+.catering-breadcrumb { display: block; margin-bottom: 1.5rem; font-size: .8rem; }
+.catering-breadcrumb a { text-transform: none; letter-spacing: normal; font-size: inherit; }
