@@ -1,3 +1,10 @@
+@font-face { font-family: "Bamberg Serial"; src: url("assets/fonts/bamberg-regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cera Basic"; src: url("assets/fonts/cera-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Century Gothic"; src: url("assets/fonts/century-gothic-regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Century Gothic"; src: url("assets/fonts/century-gothic-bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Century Gothic"; src: url("assets/fonts/century-gothic-italic.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Century Gothic"; src: url("assets/fonts/century-gothic-bold-italic.otf") format("opentype"); font-weight: 700; font-style: italic; font-display: swap; }
+
 :root {
   --ink: #162218;
   --forest: #20361f;
@@ -7,8 +14,9 @@
   --brass: #b78c4d;
   --clay: #a75334;
   --line: rgba(22,34,24,.17);
-  --sans: "DM Sans", sans-serif;
-  --serif: "Fraunces", serif;
+  --sans: "Century Gothic", sans-serif;
+  --serif: "Bamberg Serial", serif;
+  --secondary: "Cera Basic", sans-serif;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -37,10 +45,10 @@ nav a:hover { color: var(--clay); }
 .hero-copy { padding: clamp(4rem, 8vw, 8rem) clamp(1.5rem, 6vw, 7rem); display: flex; flex-direction: column; justify-content: center; }
 .eyebrow { margin: 0 0 1.1rem; color: var(--clay); font-size: .7rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
 h1, h2, h3, p { margin-top: 0; }
-h1, h2 { font-family: var(--serif); font-weight: 500; letter-spacing: -.035em; line-height: .97; }
+h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -.035em; line-height: .97; }
 h1 { max-width: 760px; margin-bottom: 1.5rem; font-size: clamp(3.7rem, 6.8vw, 7.6rem); }
 h2 { font-size: clamp(2.6rem, 5vw, 5.25rem); }
-h3 { font-family: var(--serif); font-size: 1.55rem; line-height: 1.12; }
+h3 { font-family: var(--secondary); font-size: 1.55rem; line-height: 1.12; }
 .hero-lead { max-width: 570px; color: #455047; font-size: clamp(1rem, 1.4vw, 1.2rem); }
 .hero-actions { margin-top: 1.5rem; display: flex; align-items: center; gap: 1.5rem; }
 .text-link { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; text-underline-offset: .25rem; }
